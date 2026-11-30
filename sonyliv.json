@@ -1,8 +1,43 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "18:51:03 30-11-2026",
+    "last update time": "19:01:09 30-11-2026",
     "matches": [
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557411_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029522/1795034422000879_ISL26_NorthEast_United_FC_vs_Punjab_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "NorthEast United FC vs Punjab FC - 30 Nov 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796088669~acl=/*~id=05388992036519419596737188480943~hmac=0d296db4fdfbf5d13d44a41c0daa7141c50833078694ba517fc282842e4fd16c",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796088669~acl=/*~id=05388992036519419596737188480943~hmac=0d296db4fdfbf5d13d44a41c0daa7141c50833078694ba517fc282842e4fd16c",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796088669~acl=/*~id=05388992036519419596737188480943~hmac=0d296db4fdfbf5d13d44a41c0daa7141c50833078694ba517fc282842e4fd16c"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557411_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029522/1795034422000879_ISL26_NorthEast_United_FC_vs_Punjab_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "NorthEast United FC vs Punjab FC - 30 Nov 2026 [HIN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796088669~acl=/*~id=05388992036519419596737188480943~hmac=0d296db4fdfbf5d13d44a41c0daa7141c50833078694ba517fc282842e4fd16c",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796088669~acl=/*~id=05388992036519419596737188480943~hmac=0d296db4fdfbf5d13d44a41c0daa7141c50833078694ba517fc282842e4fd16c",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796088669~acl=/*~id=05388992036519419596737188480943~hmac=0d296db4fdfbf5d13d44a41c0daa7141c50833078694ba517fc282842e4fd16c"
+        },
+        {
+            "event_category": "Cricket",
+            "isLive": false,
+            "contentId": 1090557668,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030376/1796043948049476_asia-cup-landscape.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - Asia Cup 2027"
+        },
         {
             "event_category": "Cricket",
             "isLive": false,
@@ -11,6 +46,15 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - 2nd Test - India Tour Of New Zealand 2026"
+        },
+        {
+            "event_category": "Fight Sports",
+            "isLive": false,
+            "contentId": 1090557648,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030376/1796043975743476_ufc335_landscape.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes"
         }
     ]
 }
