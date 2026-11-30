@@ -1,34 +1,8 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "21:42:54 30-11-2026",
+    "last update time": "21:52:59 30-11-2026",
     "matches": [
-        {
-            "event_category": "Football",
-            "isLive": true,
-            "contentId": "1090557411_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029522/1795034422000879_ISL26_NorthEast_United_FC_vs_Punjab_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "NorthEast United FC vs Punjab FC - 30 Nov 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796098374~acl=/*~id=98512434117089368320180530237866~hmac=4d68fc1b548a2c0a9bc6ae166c485ac408fd68c40369f2989822cf0201374919",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796098374~acl=/*~id=98512434117089368320180530237866~hmac=4d68fc1b548a2c0a9bc6ae166c485ac408fd68c40369f2989822cf0201374919",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796098374~acl=/*~id=98512434117089368320180530237866~hmac=4d68fc1b548a2c0a9bc6ae166c485ac408fd68c40369f2989822cf0201374919"
-        },
-        {
-            "event_category": "Football",
-            "isLive": true,
-            "contentId": "1090557411_HIN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029522/1795034422000879_ISL26_NorthEast_United_FC_vs_Punjab_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "NorthEast United FC vs Punjab FC - 30 Nov 2026 [HIN]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796098374~acl=/*~id=98512434117089368320180530237866~hmac=4d68fc1b548a2c0a9bc6ae166c485ac408fd68c40369f2989822cf0201374919",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796098374~acl=/*~id=98512434117089368320180530237866~hmac=4d68fc1b548a2c0a9bc6ae166c485ac408fd68c40369f2989822cf0201374919",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796098374~acl=/*~id=98512434117089368320180530237866~hmac=4d68fc1b548a2c0a9bc6ae166c485ac408fd68c40369f2989822cf0201374919"
-        },
         {
             "event_category": "Cricket",
             "isLive": false,
