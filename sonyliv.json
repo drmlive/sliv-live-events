@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "17:15:25 01-12-2026",
+    "last update time": "17:25:29 01-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -20,6 +20,51 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090557870,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030444/1796118128291114_matchday_6_landscape_thumbnail.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090557866,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030442/1796118283715288_barcelona_vs_man_city_landscape_thumbnail.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - FC Barcelona vs Manchester City - UEFA Champions League 2026-27"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090557869,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030441/1796118180762454_aston_villa_vs_psg_landscape_thumbnail.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - Aston Villa vs PSG - UEFA Champions League 2026-27"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090557868,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030440/1796118226503280_arsenal_vs_real_madrid_landscape_thumbnail.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - Arsenal FC vs Real Madrid - UEFA Champions League 2026-27"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090557874,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030443/1796118065648388_liverpool_vs_porto_landscape_thumbnail.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - Liverpool vs FC Porto - UEFA Champions League 2026-27"
         }
     ]
 }
