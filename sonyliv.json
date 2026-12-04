@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "00:15:02 05-12-2026",
+    "last update time": "00:25:11 05-12-2026",
     "matches": [
         {
             "event_category": "Boxing",
@@ -12,9 +12,9 @@
             "audioLanguageName": "ENG",
             "event_name": "Zuffa Boxing",
             "match_name": "Prelims & Main Card - 4 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796453102~acl=/*~id=14086821020167610248261533458468~hmac=556ae102a3ccf864dc63e8f95ffbe54d63311581804150a691b0fc3764d03ff7",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796453102~acl=/*~id=14086821020167610248261533458468~hmac=556ae102a3ccf864dc63e8f95ffbe54d63311581804150a691b0fc3764d03ff7",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796453102~acl=/*~id=14086821020167610248261533458468~hmac=556ae102a3ccf864dc63e8f95ffbe54d63311581804150a691b0fc3764d03ff7"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796453711~acl=/*~id=78864756470452022410332993895745~hmac=4df129285adb7a5254e0599530079c3976b6d7dd60d64dba084bfddc3c02511b",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796453711~acl=/*~id=78864756470452022410332993895745~hmac=4df129285adb7a5254e0599530079c3976b6d7dd60d64dba084bfddc3c02511b",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796453711~acl=/*~id=78864756470452022410332993895745~hmac=4df129285adb7a5254e0599530079c3976b6d7dd60d64dba084bfddc3c02511b"
         },
         {
             "event_category": "Football",
@@ -62,6 +62,15 @@
             "event_name": "Upcoming - Liverpool vs FC Porto - UEFA Champions League 2026-27"
         },
         {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090558161,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796195961157802_ISL_FC-Goa-vs-Mumbai-City-FC_Promo_today_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27"
+        },
+        {
             "event_category": "Cricket",
             "isLive": false,
             "contentId": 1090558173,
@@ -87,15 +96,6 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796195961157802_ISL_FC-Goa-vs-Mumbai-City-FC_Promo_today_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Cricket",
