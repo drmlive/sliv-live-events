@@ -1,8 +1,21 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "07:24:32 04-12-2026",
+    "last update time": "07:34:38 04-12-2026",
     "matches": [
+        {
+            "event_category": "Golf",
+            "isLive": true,
+            "contentId": "1090557878_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113933973310_DP-World_27_Australian-Open_Day-2_landscape_thumb.jpg",
+            "broadcast_channel": "LIV",
+            "audioLanguageName": "ENG",
+            "event_name": "DP World Tour",
+            "match_name": "Capital.com Australian Open - Day 2 - 4 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Cap0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796393078~acl=/*~id=39717180627324873733483876267958~hmac=cd6048aca686b6934822acf4c24a93702de9f7bb59b6de0b101cdd69afec6264",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Cap0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796393078~acl=/*~id=39717180627324873733483876267958~hmac=cd6048aca686b6934822acf4c24a93702de9f7bb59b6de0b101cdd69afec6264",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Cap0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796393078~acl=/*~id=39717180627324873733483876267958~hmac=cd6048aca686b6934822acf4c24a93702de9f7bb59b6de0b101cdd69afec6264"
+        },
         {
             "event_category": "Football",
             "isLive": false,
