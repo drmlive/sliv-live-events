@@ -1,8 +1,47 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "18:25:27 05-12-2026",
+    "last update time": "18:35:18 05-12-2026",
     "matches": [
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557961_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557961_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [HIN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557961_BEN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "BEN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [BEN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b"
+        },
         {
             "event_category": "Football",
             "isLive": true,
@@ -12,9 +51,9 @@
             "audioLanguageName": "ENG",
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796518527~acl=/*~id=25501255869953941289944792661087~hmac=c676ae5da5335777377f1a21121e0e08add0261fdff6875dfb98e49bc2f3c8de",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796518527~acl=/*~id=25501255869953941289944792661087~hmac=c676ae5da5335777377f1a21121e0e08add0261fdff6875dfb98e49bc2f3c8de",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796518527~acl=/*~id=25501255869953941289944792661087~hmac=c676ae5da5335777377f1a21121e0e08add0261fdff6875dfb98e49bc2f3c8de"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b"
         },
         {
             "event_category": "Football",
@@ -25,9 +64,9 @@
             "audioLanguageName": "HIN",
             "event_name": "MG Indian Super League 2026-27",
             "match_name": "FC Goa vs Mumbai City FC - 5 Dec 2026 [HIN]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796518527~acl=/*~id=25501255869953941289944792661087~hmac=c676ae5da5335777377f1a21121e0e08add0261fdff6875dfb98e49bc2f3c8de",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796518527~acl=/*~id=25501255869953941289944792661087~hmac=c676ae5da5335777377f1a21121e0e08add0261fdff6875dfb98e49bc2f3c8de",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796518527~acl=/*~id=25501255869953941289944792661087~hmac=c676ae5da5335777377f1a21121e0e08add0261fdff6875dfb98e49bc2f3c8de"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b"
         },
         {
             "event_category": "Golf",
@@ -38,9 +77,9 @@
             "audioLanguageName": "ENG",
             "event_name": "DP World Tour",
             "match_name": "Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796518527~acl=/*~id=25501255869953941289944792661087~hmac=c676ae5da5335777377f1a21121e0e08add0261fdff6875dfb98e49bc2f3c8de",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796518527~acl=/*~id=25501255869953941289944792661087~hmac=c676ae5da5335777377f1a21121e0e08add0261fdff6875dfb98e49bc2f3c8de",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796518527~acl=/*~id=25501255869953941289944792661087~hmac=c676ae5da5335777377f1a21121e0e08add0261fdff6875dfb98e49bc2f3c8de"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796519117~acl=/*~id=83714763737974238032315673803488~hmac=a948dbd40eec352fac4c5bcefca0cfb9676df320c37937530ebe0e8c426a081b"
         },
         {
             "event_category": "Football",
@@ -77,15 +116,6 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - Aston Villa vs PSG - UEFA Champions League 2026-27"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796197983449802_ISL_Inter-Kashi-vs-Mohun-Bagan-Super-Giant_Promo_tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Football",
@@ -131,6 +161,15 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UEFA Champions League 2026-27"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090558161,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796197983449802_ISL_Inter-Kashi-vs-Mohun-Bagan-Super-Giant_Promo_tonight_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Cricket",
