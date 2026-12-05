@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "13:22:20 05-12-2026",
+    "last update time": "13:32:25 05-12-2026",
     "matches": [
         {
             "event_category": "Football",
@@ -83,6 +83,15 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090558294,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030655/1796453812952393_champions_leagues_9th_Dec__landscape_thumbnail.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "Upcoming - UEFA Champions League 2026-27"
         },
         {
             "event_category": "Cricket",
