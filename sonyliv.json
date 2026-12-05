@@ -1,8 +1,34 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "15:53:49 05-12-2026",
+    "last update time": "16:03:54 05-12-2026",
     "matches": [
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557926_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796510034~acl=/*~id=46857196785662737170278610128627~hmac=34233f2177572126c303b1c1a071f49aac0d65374002dd42c6cf0a61e5f41ce5",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796510034~acl=/*~id=46857196785662737170278610128627~hmac=34233f2177572126c303b1c1a071f49aac0d65374002dd42c6cf0a61e5f41ce5",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796510034~acl=/*~id=46857196785662737170278610128627~hmac=34233f2177572126c303b1c1a071f49aac0d65374002dd42c6cf0a61e5f41ce5"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090557926_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "FC Goa vs Mumbai City FC - 5 Dec 2026 [HIN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796510034~acl=/*~id=46857196785662737170278610128627~hmac=34233f2177572126c303b1c1a071f49aac0d65374002dd42c6cf0a61e5f41ce5",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796510034~acl=/*~id=46857196785662737170278610128627~hmac=34233f2177572126c303b1c1a071f49aac0d65374002dd42c6cf0a61e5f41ce5",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796510034~acl=/*~id=46857196785662737170278610128627~hmac=34233f2177572126c303b1c1a071f49aac0d65374002dd42c6cf0a61e5f41ce5"
+        },
         {
             "event_category": "Golf",
             "isLive": true,
@@ -12,9 +38,9 @@
             "audioLanguageName": "ENG",
             "event_name": "DP World Tour",
             "match_name": "Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796509428~acl=/*~id=94679775118798540272523433497526~hmac=3e0b60c049ddf53491f5a7dbfbb8950878b919bebb0f3da9cf088b20e6124e1f",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796509428~acl=/*~id=94679775118798540272523433497526~hmac=3e0b60c049ddf53491f5a7dbfbb8950878b919bebb0f3da9cf088b20e6124e1f",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796509428~acl=/*~id=94679775118798540272523433497526~hmac=3e0b60c049ddf53491f5a7dbfbb8950878b919bebb0f3da9cf088b20e6124e1f"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796510034~acl=/*~id=46857196785662737170278610128627~hmac=34233f2177572126c303b1c1a071f49aac0d65374002dd42c6cf0a61e5f41ce5",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796510034~acl=/*~id=46857196785662737170278610128627~hmac=34233f2177572126c303b1c1a071f49aac0d65374002dd42c6cf0a61e5f41ce5",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796510034~acl=/*~id=46857196785662737170278610128627~hmac=34233f2177572126c303b1c1a071f49aac0d65374002dd42c6cf0a61e5f41ce5"
         },
         {
             "event_category": "Football",
