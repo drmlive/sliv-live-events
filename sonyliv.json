@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "10:51:00 05-12-2026",
+    "last update time": "11:01:07 05-12-2026",
     "matches": [
         {
             "event_category": "Golf",
@@ -12,9 +12,9 @@
             "audioLanguageName": "ENG",
             "event_name": "DP World Tour",
             "match_name": "Capital.com Australian Open - Day 3 - 5 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796491260~acl=/*~id=69986387965911930596309710487412~hmac=46842bf905b94b9994617926a625d037aba0fd1327a07eeff672068a7a18fa56",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796491260~acl=/*~id=69986387965911930596309710487412~hmac=46842bf905b94b9994617926a625d037aba0fd1327a07eeff672068a7a18fa56",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796491260~acl=/*~id=69986387965911930596309710487412~hmac=46842bf905b94b9994617926a625d037aba0fd1327a07eeff672068a7a18fa56"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796491866~acl=/*~id=59273742960694912675240478852313~hmac=d32d37f5a2e1ef63db177976554a64d35e1a64bf8e32d00c60d0b0eddb69da71",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796491866~acl=/*~id=59273742960694912675240478852313~hmac=d32d37f5a2e1ef63db177976554a64d35e1a64bf8e32d00c60d0b0eddb69da71",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796491866~acl=/*~id=59273742960694912675240478852313~hmac=d32d37f5a2e1ef63db177976554a64d35e1a64bf8e32d00c60d0b0eddb69da71"
         },
         {
             "event_category": "Football",
@@ -33,6 +33,15 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - Arsenal FC vs Real Madrid - UEFA Champions League 2026-27"
+        },
+        {
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090558161,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796195961157802_ISL_FC-Goa-vs-Mumbai-City-FC_Promo_today_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Football",
@@ -60,15 +69,6 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - Liverpool vs FC Porto - UEFA Champions League 2026-27"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796195961157802_ISL_FC-Goa-vs-Mumbai-City-FC_Promo_today_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Cricket",
