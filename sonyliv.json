@@ -1,8 +1,151 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "00:49:23 09-12-2026",
+    "last update time": "00:59:30 09-12-2026",
     "matches": [
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558118_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "FC Barcelona vs Manchester City - 9 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558118_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "FC Barcelona vs Manchester City - 9 Dec 2026 [HIN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558118_TAM",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "TAM",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "FC Barcelona vs Manchester City - 9 Dec 2026 [TAM]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558118_TEL",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "TEL",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "FC Barcelona vs Manchester City - 9 Dec 2026 [TEL]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558118_KAN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "KAN",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "FC Barcelona vs Manchester City - 9 Dec 2026 [KAN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558117_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619398975705_UCL26_Aston-Villa-vs-PSG_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Aston Villa vs PSG - 9 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558120_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795672896301264_UCL26_Man-United-vs-RB-Leipzig_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Manchester United vs RB Leipzig - 9 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558119_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030369/1795621942432121_UCL26_Bayern_vsSlavia-Praha_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Bayern M\u00fcnchen vs Slavia Praha - 9 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558116_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619041141706_UCL26_Roma-vs-Sporting_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Roma vs Sporting CP - 9 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558115_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795615604861705_UCL26_Athens-FC-vs-Galatasaray_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Athens FC vs Galatasaray - 9 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558121_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795673357787264_UCL26_Napoli-vs-Club-Brugge_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Champions League 2026-27",
+            "match_name": "Napoli vs Club Brugge - 9 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
+        },
         {
             "event_category": "Football",
             "isLive": true,
@@ -12,9 +155,9 @@
             "audioLanguageName": "ENG",
             "event_name": "UEFA Champions League 2026-27",
             "match_name": "Villarreal CF vs Sabah FC - 8 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796800763~acl=/*~id=26104733048682630963236565523287~hmac=28f7bfb66558696b3e8993d665167c4b63f957f52ce0b376333690ddfcf800bd",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796800763~acl=/*~id=26104733048682630963236565523287~hmac=28f7bfb66558696b3e8993d665167c4b63f957f52ce0b376333690ddfcf800bd",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796800763~acl=/*~id=26104733048682630963236565523287~hmac=28f7bfb66558696b3e8993d665167c4b63f957f52ce0b376333690ddfcf800bd"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
         },
         {
             "event_category": "Football",
@@ -25,18 +168,9 @@
             "audioLanguageName": "ENG",
             "event_name": "UEFA Champions League 2026-27",
             "match_name": "Viking FK vs Feyenoord - 8 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796800763~acl=/*~id=26104733048682630963236565523287~hmac=28f7bfb66558696b3e8993d665167c4b63f957f52ce0b376333690ddfcf800bd",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796800763~acl=/*~id=26104733048682630963236565523287~hmac=28f7bfb66558696b3e8993d665167c4b63f957f52ce0b376333690ddfcf800bd",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796800763~acl=/*~id=26104733048682630963236565523287~hmac=28f7bfb66558696b3e8993d665167c4b63f957f52ce0b376333690ddfcf800bd"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090558294,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030655/1796453812952393_champions_leagues_9th_Dec__landscape_thumbnail.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - UEFA Champions League 2026-27"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796801367~acl=/*~id=45257203974699350897112780178398~hmac=bc82087cb1533729d48cd318076460ea626fc8c2570a9a6218cd45ad6d5acdaf"
         },
         {
             "event_category": "Football",
@@ -55,24 +189,6 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090557866,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030722/1796631860868765_UCL_26_Barcelona_vs_Man-City_Tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - FC Barcelona vs Manchester City - UEFA Champions League 2026-27"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090557869,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132218065608_UCL26_MD6_Aston-Villa_vs_PSG_promo_Tonight_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - Aston Villa vs PSG - UEFA Champions League 2026-27"
         },
         {
             "event_category": "Football",
