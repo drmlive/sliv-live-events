@@ -1,8 +1,21 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "17:44:56 08-12-2026",
+    "last update time": "17:55:01 08-12-2026",
     "matches": [
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558050_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030325/1796011736548475_UYL26_MD6_Napoli_vs_Club_Brugge_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Youth League 2026-27",
+            "match_name": "Napoli vs Club Brugge - 8 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796775901~acl=/*~id=66944476160292649117845108367940~hmac=b4837a50b1c6947a5f03023d922410203a4518f76a8bcc30cfc46693aed929ae",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796775901~acl=/*~id=66944476160292649117845108367940~hmac=b4837a50b1c6947a5f03023d922410203a4518f76a8bcc30cfc46693aed929ae",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796775901~acl=/*~id=66944476160292649117845108367940~hmac=b4837a50b1c6947a5f03023d922410203a4518f76a8bcc30cfc46693aed929ae"
+        },
         {
             "event_category": "Football",
             "isLive": false,
