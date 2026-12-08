@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "14:03:01 08-12-2026",
+    "last update time": "14:13:08 08-12-2026",
     "matches": [
         {
             "event_category": "Football",
@@ -58,15 +58,6 @@
             "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026"
         },
         {
-            "event_category": "Cricket",
-            "isLive": false,
-            "contentId": 1090557668,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - Asia Cup 2027"
-        },
-        {
             "event_category": "Fight Sports",
             "isLive": false,
             "contentId": 1090557648,
@@ -74,6 +65,15 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - UFC 335 - Oliveira vs Lopes"
+        },
+        {
+            "event_category": "Cricket",
+            "isLive": false,
+            "contentId": 1090557668,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030776/1796717852920635_asia_cup_champions_india_oct_2025_landscape_thumbnail.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - Asia Cup 2027"
         },
         {
             "event_category": "Football",
