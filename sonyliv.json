@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "19:46:10 08-12-2026",
+    "last update time": "19:56:16 08-12-2026",
     "matches": [
         {
             "event_category": "Football",
@@ -12,9 +12,22 @@
             "audioLanguageName": "ENG",
             "event_name": "UEFA Youth League 2026-27",
             "match_name": "Napoli vs Club Brugge - 8 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796782570~acl=/*~id=51483917643755585769563044968345~hmac=b1fcc91832753f9ceb22ac2f4c8ecd1d9ddff3e8157ad89ce5842b63648db737",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796782570~acl=/*~id=51483917643755585769563044968345~hmac=b1fcc91832753f9ceb22ac2f4c8ecd1d9ddff3e8157ad89ce5842b63648db737",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796782570~acl=/*~id=51483917643755585769563044968345~hmac=b1fcc91832753f9ceb22ac2f4c8ecd1d9ddff3e8157ad89ce5842b63648db737"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783176~acl=/*~id=16564366583126892982106963637019~hmac=a44075781478eef30223f16fe8bc33f6f4ca302a016902576af9fc64731bb07a",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783176~acl=/*~id=16564366583126892982106963637019~hmac=a44075781478eef30223f16fe8bc33f6f4ca302a016902576af9fc64731bb07a",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783176~acl=/*~id=16564366583126892982106963637019~hmac=a44075781478eef30223f16fe8bc33f6f4ca302a016902576af9fc64731bb07a"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090558051_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Youth League 2026-27",
+            "match_name": "Bayern Munich vs SK Slavia Praha - 8 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783176~acl=/*~id=16564366583126892982106963637019~hmac=a44075781478eef30223f16fe8bc33f6f4ca302a016902576af9fc64731bb07a",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783176~acl=/*~id=16564366583126892982106963637019~hmac=a44075781478eef30223f16fe8bc33f6f4ca302a016902576af9fc64731bb07a",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796783176~acl=/*~id=16564366583126892982106963637019~hmac=a44075781478eef30223f16fe8bc33f6f4ca302a016902576af9fc64731bb07a"
         },
         {
             "event_category": "Football",
