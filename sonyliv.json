@@ -1,8 +1,21 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "05:17:42 12-12-2026",
+    "last update time": "05:27:50 12-12-2026",
     "matches": [
+        {
+            "event_category": "Cricket",
+            "isLive": true,
+            "contentId": "1090559047_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797074812479_NZ-W_vs_BAN-W_2nd-T20I_live_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "ENG",
+            "event_name": "Bangladesh Women's Tour of New Zealand 2026",
+            "match_name": "2nd T20I - 12 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797076670~acl=/*~id=89324041377300263701335142133248~hmac=d8736267acd13adae8b9cd252b61932f29e0fd284771d3811cb4b83052359c0e",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797076670~acl=/*~id=89324041377300263701335142133248~hmac=d8736267acd13adae8b9cd252b61932f29e0fd284771d3811cb4b83052359c0e",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797076670~acl=/*~id=89324041377300263701335142133248~hmac=d8736267acd13adae8b9cd252b61932f29e0fd284771d3811cb4b83052359c0e"
+        },
         {
             "event_category": "Cricket",
             "isLive": false,
