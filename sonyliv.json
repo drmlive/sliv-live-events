@@ -1,17 +1,20 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "10:02:31 15-12-2026",
+    "last update time": "10:12:39 15-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
             "isLive": true,
-            "contentId": 1090559343,
+            "contentId": "1090559343_ENG",
             "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "DP World Women's U19 Asia Cup 2026",
-            "match_name": "India vs Thailand - 15 Dec 2026"
+            "match_name": "India vs Thailand - 15 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352959~acl=/*~id=36782180244991813395953102875346~hmac=741e5119cb5563f2ddb4f36e8474ff8c1a50057126ca2274dec99ce02056c313",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352959~acl=/*~id=36782180244991813395953102875346~hmac=741e5119cb5563f2ddb4f36e8474ff8c1a50057126ca2274dec99ce02056c313",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352959~acl=/*~id=36782180244991813395953102875346~hmac=741e5119cb5563f2ddb4f36e8474ff8c1a50057126ca2274dec99ce02056c313"
         },
         {
             "event_category": "Cricket",
@@ -22,9 +25,9 @@
             "audioLanguageName": "ENG",
             "event_name": "Bangladesh Women's Tour of New Zealand 2026",
             "match_name": "3rd T20I - 14 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352351~acl=/*~id=56412977081998749714437151862207~hmac=f8bbbb4a6a05fe67d70d83e60c38e52ace5e390547695af2ab6cb7912a7d1d05",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352351~acl=/*~id=56412977081998749714437151862207~hmac=f8bbbb4a6a05fe67d70d83e60c38e52ace5e390547695af2ab6cb7912a7d1d05",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352351~acl=/*~id=56412977081998749714437151862207~hmac=f8bbbb4a6a05fe67d70d83e60c38e52ace5e390547695af2ab6cb7912a7d1d05"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352959~acl=/*~id=36782180244991813395953102875346~hmac=741e5119cb5563f2ddb4f36e8474ff8c1a50057126ca2274dec99ce02056c313",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352959~acl=/*~id=36782180244991813395953102875346~hmac=741e5119cb5563f2ddb4f36e8474ff8c1a50057126ca2274dec99ce02056c313",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797352959~acl=/*~id=36782180244991813395953102875346~hmac=741e5119cb5563f2ddb4f36e8474ff8c1a50057126ca2274dec99ce02056c313"
         },
         {
             "event_category": "Football",
