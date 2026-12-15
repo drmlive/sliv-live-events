@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "14:04:53 15-12-2026",
+    "last update time": "14:14:59 15-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -12,9 +12,9 @@
             "audioLanguageName": "ENG",
             "event_name": "DP World Women's U19 Asia Cup 2026",
             "match_name": "Pakistan vs Indonesia - 15 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797366892~acl=/*~id=36673177499013334767518785693709~hmac=16c84c8d9fb4a13a0165563b33992e4aa5c35e2699f660a06536108730783702",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797366892~acl=/*~id=36673177499013334767518785693709~hmac=16c84c8d9fb4a13a0165563b33992e4aa5c35e2699f660a06536108730783702",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797366892~acl=/*~id=36673177499013334767518785693709~hmac=16c84c8d9fb4a13a0165563b33992e4aa5c35e2699f660a06536108730783702"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797367499~acl=/*~id=85287212491761366207325755099568~hmac=a4c2550d0909f2ca801ee1819fc9abcc6459670ba975b7418c62d214c02c7984",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797367499~acl=/*~id=85287212491761366207325755099568~hmac=a4c2550d0909f2ca801ee1819fc9abcc6459670ba975b7418c62d214c02c7984",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797367499~acl=/*~id=85287212491761366207325755099568~hmac=a4c2550d0909f2ca801ee1819fc9abcc6459670ba975b7418c62d214c02c7984"
         },
         {
             "event_category": "Football",
@@ -24,6 +24,15 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - MG Indian Super League 2026-27"
+        },
+        {
+            "event_category": "Cricket",
+            "isLive": false,
+            "contentId": 1090558173,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030975/1796985950718156_ACC_Womens_U19_Asia_Cup_2026_GOB_Landscape_Thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026"
         },
         {
             "event_category": "Cricket",
@@ -42,15 +51,6 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - DP World Asia Cup 2027"
-        },
-        {
-            "event_category": "Cricket",
-            "isLive": false,
-            "contentId": 1090558173,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030975/1796985950718156_ACC_Womens_U19_Asia_Cup_2026_GOB_Landscape_Thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026"
         }
     ]
 }
