@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "15:59:42 16-12-2026",
+    "last update time": "16:09:50 16-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -12,9 +12,48 @@
             "audioLanguageName": "ENG",
             "event_name": "DP World Women's U19 Asia Cup 2026",
             "match_name": "Sri Lanka vs Nepal - 16 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797460182~acl=/*~id=67144701211256937481301850899789~hmac=58747ba22369775cf99c0eb67f9430f5754e1083b88251998f4f06d9014351f6",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797460182~acl=/*~id=67144701211256937481301850899789~hmac=58747ba22369775cf99c0eb67f9430f5754e1083b88251998f4f06d9014351f6",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797460182~acl=/*~id=67144701211256937481301850899789~hmac=58747ba22369775cf99c0eb67f9430f5754e1083b88251998f4f06d9014351f6"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090559495_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Chennaiyin FC vs Inter Kashi - 16 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090559495_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Chennaiyin FC vs Inter Kashi - 16 Dec 2026 [HIN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090559495_TAM",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "TAM",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Chennaiyin FC vs Inter Kashi - 16 Dec 2026 [TAM]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797460789~acl=/*~id=03836588946156185155668182261055~hmac=0d5190a1f2941418d8a978e94b25308a0503692e3cc3601f8cd14f6c9f9ee3fc"
         },
         {
             "event_category": "Football",
