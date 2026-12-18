@@ -1,16 +1,20 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "13:47:38 18-12-2026",
+    "last update time": "13:57:44 18-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
-            "isLive": false,
-            "contentId": 1090559778,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433662474918_AC26_womensU19_india_vs_Bangladesh_today_landscape_thumb.jpg",
+            "isLive": true,
+            "contentId": "1090559743_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - India vs Bangladesh - DP World Women's U19 Asia Cup 2026"
+            "audioLanguageName": "ENG",
+            "event_name": "DP World Women's U19 Asia Cup 2026",
+            "match_name": "India vs Bangladesh - Semi-Final - 18 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797625664~acl=/*~id=64493102992884312536831030929509~hmac=2c158a77f006ee461ebdd1d2d6db588005912f34010633b779b880cb0c60da0b",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797625664~acl=/*~id=64493102992884312536831030929509~hmac=2c158a77f006ee461ebdd1d2d6db588005912f34010633b779b880cb0c60da0b",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797625664~acl=/*~id=64493102992884312536831030929509~hmac=2c158a77f006ee461ebdd1d2d6db588005912f34010633b779b880cb0c60da0b"
         },
         {
             "event_category": "Football",
