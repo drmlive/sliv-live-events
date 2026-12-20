@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "15:55:19 20-12-2026",
+    "last update time": "16:04:54 20-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -12,15 +12,41 @@
             "audioLanguageName": "ENG",
             "event_name": "DP World Women's U19 Asia Cup 2026",
             "match_name": "Sri Lanka vs India - Final - 20 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797805519~acl=/*~id=35995581429623132351715625777000~hmac=9eac62bb98fab5d401d04a110381a5a591c34f9c7a04d170175b4b383278d9a5",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797805519~acl=/*~id=35995581429623132351715625777000~hmac=9eac62bb98fab5d401d04a110381a5a591c34f9c7a04d170175b4b383278d9a5",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797805519~acl=/*~id=35995581429623132351715625777000~hmac=9eac62bb98fab5d401d04a110381a5a591c34f9c7a04d170175b4b383278d9a5"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090559930_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28"
+        },
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090559930_HIN",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "MG Indian Super League 2026-27",
+            "match_name": "Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797806093~acl=/*~id=09510546706446972511570110090407~hmac=64c17545117da1e3c0e3cae952b6b7ec686b01c6330038d3d89db7f4a1077e28"
         },
         {
             "event_category": "Football",
             "isLive": false,
             "contentId": 1090558161,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031164/1797411247966670_ISL26_Sporting-Club-Delhi-vs-Churchill-Brothers-FC_promo_Today_landscape_thumb.jpg",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031164/1797411839556670_ISL26_Odisha-FC-vs-Kerala-Blasters-FC_promo_Tonight_landscape_thumb.jpg",
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - MG Indian Super League 2026-27"
