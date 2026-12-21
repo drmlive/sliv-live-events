@@ -1,34 +1,8 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "21:42:31 21-12-2026",
+    "last update time": "21:52:36 21-12-2026",
     "matches": [
-        {
-            "event_category": "Football",
-            "isLive": true,
-            "contentId": "1090560172_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "ENG",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Mumbai City FC vs Inter Kashi - 21 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797912750~acl=/*~id=78580713075576792023136548072426~hmac=64265f4045feb0a0a1544c01c3599d9f91e63ef69001281da25d1ce41b4f9c4a",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797912750~acl=/*~id=78580713075576792023136548072426~hmac=64265f4045feb0a0a1544c01c3599d9f91e63ef69001281da25d1ce41b4f9c4a",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797912750~acl=/*~id=78580713075576792023136548072426~hmac=64265f4045feb0a0a1544c01c3599d9f91e63ef69001281da25d1ce41b4f9c4a"
-        },
-        {
-            "event_category": "Football",
-            "isLive": true,
-            "contentId": "1090560172_HIN",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "MG Indian Super League 2026-27",
-            "match_name": "Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797912750~acl=/*~id=78580713075576792023136548072426~hmac=64265f4045feb0a0a1544c01c3599d9f91e63ef69001281da25d1ce41b4f9c4a",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797912750~acl=/*~id=78580713075576792023136548072426~hmac=64265f4045feb0a0a1544c01c3599d9f91e63ef69001281da25d1ce41b4f9c4a",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797912750~acl=/*~id=78580713075576792023136548072426~hmac=64265f4045feb0a0a1544c01c3599d9f91e63ef69001281da25d1ce41b4f9c4a"
-        },
         {
             "event_category": "Football",
             "isLive": false,
