@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "17:22:34 31-12-2026",
+    "last update time": "17:32:40 31-12-2026",
     "matches": [
         {
             "event_category": "Football",
@@ -20,6 +20,15 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - 26 Ke Special 26"
+        },
+        {
+            "event_category": "Cricket",
+            "isLive": false,
+            "contentId": 1090561254,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031660/1798712878558372_SL_vs_NZ_promo_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 5",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - Sri Lanka tour of New Zealand 2027"
         },
         {
             "event_category": "Tennis",
