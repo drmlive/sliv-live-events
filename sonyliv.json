@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "11:11:23 01-01-2027",
+    "last update time": "11:21:28 01-01-2027",
     "matches": [
         {
             "event_category": "Tennis",
@@ -12,9 +12,9 @@
             "audioLanguageName": "ENG",
             "event_name": "United Cup 2027",
             "match_name": "Day 1 - 1 Jan 2027 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798825283~acl=/*~id=76028181031932867252451401821468~hmac=73597920477d9463f606c7d7ccf39893d9a229b6838765bcf55e668d1bdc6dd0",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798825283~acl=/*~id=76028181031932867252451401821468~hmac=73597920477d9463f606c7d7ccf39893d9a229b6838765bcf55e668d1bdc6dd0",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798825283~acl=/*~id=76028181031932867252451401821468~hmac=73597920477d9463f606c7d7ccf39893d9a229b6838765bcf55e668d1bdc6dd0"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798825843~acl=/*~id=54848065751143892706496562313786~hmac=786f58323348d174d7370f6a32d667331c8941c582a300eb4e19ea74c7a16630",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798825843~acl=/*~id=54848065751143892706496562313786~hmac=786f58323348d174d7370f6a32d667331c8941c582a300eb4e19ea74c7a16630",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798825843~acl=/*~id=54848065751143892706496562313786~hmac=786f58323348d174d7370f6a32d667331c8941c582a300eb4e19ea74c7a16630"
         },
         {
             "event_category": "Football",
@@ -24,15 +24,6 @@
             "broadcast_channel": "Sony Sports Ten 2",
             "audioLanguageName": "HIN",
             "event_name": "Upcoming - MG Indian Super League 2026-27"
-        },
-        {
-            "event_category": "Cricket",
-            "isLive": false,
-            "contentId": 1090560866,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031597/1798553199155339_26Ke_khaas_26_dated_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "ENG",
-            "event_name": "Upcoming - 26 Ke Special 26"
         },
         {
             "event_category": "Cricket",
